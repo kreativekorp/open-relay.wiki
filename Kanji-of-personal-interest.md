@@ -1,6 +1,6 @@
-I will eventually be including all ~3400-~3500 kanji from the kanji frequency chart (漢字出現頻度表 順位対照表) version 1.2 from the Agency for Cultural Affairs (文化庁).
+I will eventually be including all 3400〜3500 kanji from the kanji frequency chart (漢字出現頻度表 順位対照表) version 1.2 from the Agency for Cultural Affairs (文化庁). There is no need to create issues requesting large collections of kanji.
 
-I receive 1 kanji a day in my email inbox and am currently (2025-02-24) adding 4 kanji a day (although I might skip some days). When my inbox runs out I will take kanji from this list. When this list runs out I will fast forward through the rest I guess; I'll burn that bridge when I come to it.
+I receive 1 kanji a day in my email inbox and am currently (2025-02-24) adding 4 kanji a day (although I might skip some days). When my inbox runs out I will take kanji from this list. When this list runs out I will fast forward through the rest I guess. Or maybe I'll slow down to 1 per day. I'll burn that bridge when I come to it.
 
 Current position in queue (2025-02-24): 56
 
@@ -41,6 +41,7 @@ Queued in inbox (2025-02-24): 166
 
 | &#9745; | kj |   cp   | posn | meaning          |
 | ------- | -- | ------ | ---- | ---------------- |
+| &#9745; | 方 | `65B9` | 33   | way              |
 | &#9744; | 東 | `6771` | 110  | east             |
 | &#9744; | 西 | `897F` | 146  | west             |
 | &#9744; | 北 | `5317` | 232  | north            |
