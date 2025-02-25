@@ -1,3 +1,7 @@
+I will eventually be including all ~3400-~3500 kanji from the kanji frequency chart (漢字出現頻度表 順位対照表) version 1.2 from the Agency for Cultural Affairs (文化庁).
+
+I receive 1 kanji a day in my email inbox and am currently (2025-02-24) adding 4 kanji a day (although I might skip some days). When my inbox runs out I will take kanji from this list. When this list runs out I will fast forward through the rest I guess; I'll burn that bridge when I come to it.
+
 Current position in queue (2025-02-24): 56
 
 Queued in inbox (2025-02-24): 166
