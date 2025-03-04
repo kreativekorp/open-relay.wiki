@@ -2,9 +2,9 @@ I will eventually be including all 3400〜3500 kanji from the kanji frequency ch
 
 I receive 1 kanji a day in my email inbox and am currently (2025-02-24) adding 4 kanji a day (although I might skip some days). When my inbox runs out I will take kanji from this list. When this list runs out I will fast forward through the rest I guess. Or maybe I'll slow down to 1 per day. I'll burn that bridge when I come to it.
 
-Current position in queue (2025-02-24): 56
+Current position in queue (2025-03-03): 64
 
-Queued in inbox (2025-02-24): 166
+Queued in inbox (2025-03-03): 173
 
 | &#9745; | kj |   cp   | posn | meaning          |
 | ------- | -- | ------ | ---- | ---------------- |
@@ -47,6 +47,7 @@ Queued in inbox (2025-02-24): 166
 | &#9744; | 北 | `5317` | 232  | north            |
 | &#9744; | 想 | `60F3` | 302  | idea             |
 | &#9744; | 南 | `5357` | 378  | south            |
+| &#9744; | 娘 | `5A18` | 612  | daughter         |
 | &#9744; | 郷 | `90F7` | 914  | hometown         |
 | &#9744; | 怪 | `602A` | 1114 | skeptical        |
 | &#9744; | 幻 | `5E7B` | 1338 | illusion         |
@@ -54,7 +55,7 @@ Queued in inbox (2025-02-24): 166
 
 | &#9745; | kj |   cp   | posn | meaning          |
 | ------- | -- | ------ | ---- | ---------------- |
-| &#9744; | 心 | `5FC3` | 63   | heart            |
+| &#9745; | 心 | `5FC3` | 63   | heart            |
 | &#9744; | 実 | `5B9F` | 66   | fruit            |
 | &#9744; | 虫 | `866B` | 142  | insect           |
 | &#9744; | 米 | `7C73` | 308  | rice             |
