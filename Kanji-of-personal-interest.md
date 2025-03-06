@@ -2,9 +2,9 @@ I will eventually be including all 3400〜3500 kanji from the kanji frequency ch
 
 I receive 1 kanji a day in my email inbox and am currently (2025-02-24) adding 4 kanji a day (although I might skip some days). When my inbox runs out I will take kanji from this list. When this list runs out I will fast forward through the rest I guess. Or maybe I'll slow down to 1 per day. I'll burn that bridge when I come to it.
 
-Current position in queue (2025-03-03): 64
+Current position in queue (2025-03-05): 68
 
-Queued in inbox (2025-03-03): 173
+Queued in inbox (2025-03-05): 175
 
 | &#9745; | kj |   cp   | posn | meaning          |
 | ------- | -- | ------ | ---- | ---------------- |
@@ -56,7 +56,7 @@ Queued in inbox (2025-03-03): 173
 | &#9745; | kj |   cp   | posn | meaning          |
 | ------- | -- | ------ | ---- | ---------------- |
 | &#9745; | 心 | `5FC3` | 63   | heart            |
-| &#9744; | 実 | `5B9F` | 66   | fruit            |
+| &#9745; | 実 | `5B9F` | 66   | fruit            |
 | &#9744; | 虫 | `866B` | 142  | insect           |
 | &#9744; | 米 | `7C73` | 308  | rice             |
 | &#9744; | 果 | `679C` | 314  | result           |
