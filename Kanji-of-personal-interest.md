@@ -2,9 +2,9 @@ I will eventually be including all 3400〜3500 kanji from the kanji frequency ch
 
 I receive 1 kanji a day in my email inbox and am currently (2025-02-24) adding 4 kanji a day (although I might skip some days). When my inbox runs out I will take kanji from this list. When this list runs out I will fast forward through the rest I guess. Or maybe I'll slow down to 1 per day. I'll burn that bridge when I come to it.
 
-Current position in queue (2025-03-09): 93
+Current position in queue (2025-03-22): 104
 
-Queued in inbox (2025-03-09): 189
+Queued in inbox (2025-03-22): 191
 
 | &#9745; | kj |   cp   | posn | meaning          |
 | ------- | -- | ------ | ---- | ---------------- |
@@ -24,7 +24,7 @@ Queued in inbox (2025-03-09): 189
 | &#9745; | 月 | `6708` | 49   | Monday, month    |
 | &#9745; | 五 | `4E94` | 75   | five             |
 | &#9745; | 金 | `91D1` | 79   | Friday, metal    |
-| &#9744; | 四 | `56DB` | 103  | four             |
+| &#9745; | 四 | `56DB` | 103  | four             |
 | &#9744; | 九 | `4E5D` | 137  | nine             |
 | &#9744; | 八 | `516B` | 144  | eight            |
 | &#9744; | 水 | `6C34` | 146  | Wednesday, water |
