@@ -1,10 +1,10 @@
 I will eventually be including all 3400〜3500 kanji from the kanji frequency chart (漢字出現頻度表 順位対照表) version 1.2 from the Agency for Cultural Affairs (文化庁). There is no need to create issues requesting large collections of kanji.
 
-I receive 1 kanji a day in my email inbox and am currently (2025-02-24) adding 4 kanji a day (although I might skip some days). When my inbox runs out I will take kanji from this list. When this list runs out I will fast forward through the rest I guess. Or maybe I'll slow down to 1 per day. I'll burn that bridge when I come to it.
+I receive 1 kanji a day in my email inbox in order of frequency. I am currently (2025-09-01) randomly adding five kanji at a time whenever I feel like it. The five I choose may be taken either from my email inbox or from this list. If or when both lists run out I'll fast-forward through the frequency chart.
 
-* Total queued in inbox (2025-05-20): 250
-* Current position in queue (2025-05-20): 116
-* Remaining in queue (2025-05-20): 134
+* Total queued in inbox (2025-09-01): 353
+* Current position in queue (2025-09-01): 120
+* Remaining in queue (2025-09-01): 230
 
 | &#9745; | kj |   cp   | posn | meaning          |
 | ------- | -- | ------ | ---- | ---------------- |
@@ -34,10 +34,10 @@ I receive 1 kanji a day in my email inbox and am currently (2025-02-24) adding 4
 | &#9744; | 七 | `4E03` | 199  | seven            |
 | &#9744; | 円 | `5186` | 208  | yen              |
 | &#9744; | 百 | `767E` | 279  | hundred          |
-| &#9744; | 土 | `571F` | 284  | Saturday, earth  |
-| &#9744; | 千 | `5343` | 307  | thousand         |
-| &#9744; | 火 | `706B` | 465  | Tuesday, fire    |
-| &#9744; | 秒 | `79D2` | 1627 | second           |
+| &#9745; | 土 | `571F` | 284  | Saturday, earth  |
+| &#9745; | 千 | `5343` | 307  | thousand         |
+| &#9745; | 火 | `706B` | 465  | Tuesday, fire    |
+| &#9745; | 秒 | `79D2` | 1627 | second           |
 
 | &#9745; | kj |   cp   | posn | meaning          |
 | ------- | -- | ------ | ---- | ---------------- |
@@ -47,6 +47,7 @@ I receive 1 kanji a day in my email inbox and am currently (2025-02-24) adding 4
 | &#9744; | 西 | `897F` | 146  | west             |
 | &#9744; | 北 | `5317` | 232  | north            |
 | &#9744; | 命 | `547D` | 245  | life             |
+| &#9745; | 馬 | `99AC` | 298  | horse            |
 | &#9744; | 想 | `60F3` | 302  | idea             |
 | &#9744; | 南 | `5357` | 378  | south            |
 | &#9744; | 娘 | `5A18` | 612  | daughter         |
